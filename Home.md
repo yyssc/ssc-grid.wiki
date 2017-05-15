@@ -13,7 +13,7 @@
 ## form control validation 统一 API
 
 可以参照：
-- #17
+- https://github.com/yyssc/ssc-grid/issues/17
 
 ## form control UI类型
 
