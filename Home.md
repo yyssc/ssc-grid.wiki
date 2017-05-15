@@ -7,6 +7,10 @@
 
 以`TextField`为例，必须实现如上至少两个API
 
+## form control UI类型
+
+![form control ui type](https://docs.google.com/drawings/d/1_IoO0ajL-i5oJRGp3i3hiAqu4X4O5rB6iStASPu_1cs/pub?w=1507&h=1003)
+
 ## 参考
 
 - https://github.com/nicolaslopezj/simple-react-form
