@@ -10,6 +10,11 @@
 可以参照：
 - https://angular.io/docs/ts/latest/api/forms/index/FormControl-class.html
 
+## form control validation 统一 API
+
+可以参照：
+- #17
+
 ## form control UI类型
 
 ![form control ui type](https://docs.google.com/drawings/d/1_IoO0ajL-i5oJRGp3i3hiAqu4X4O5rB6iStASPu_1cs/pub?w=1507&h=1003)
